@@ -71,3 +71,16 @@ public:
                 FRONT = FRONT + 1;
         }
     }
+
+    void display()
+    {
+        int FRONT_Position = FRONT;
+        int REAR_Position = REAR;
+
+        if (FRONT == -1)
+        {
+            cout << "Queue is empty\n";
+            return;
+        }
+
+        cout << "Elements in the queue are...\n";
